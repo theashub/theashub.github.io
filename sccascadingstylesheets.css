@@ -21,7 +21,6 @@
 }
 
 /* Aspirants Filter */
-<style>
 #asprntlblFilter,#asprntlblFilter *{box-sizing:border-box;}
 #asprntlblFilter{width:100%;max-width:1200px;margin:20px auto;display:flex;align-items:stretch;position:relative;background:#fff;border:2px solid #fac926;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.06);}
 .asprntlbl-filter__item{
