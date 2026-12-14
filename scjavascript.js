@@ -1,3 +1,7 @@
+// Welcome to theAShub | The Complete Place for Learners and Aspirants 
+// HOMEPAGE SECTION 
+
+// ASPIRANTS PAGE SECTION
 // Aspirants Filter Section
 document.addEventListener("DOMContentLoaded", function(){
   const filter =
