@@ -1,6 +1,25 @@
 /* Welcome to theAShub | The Complete Place for Learners and Aspirants */
-/* Homepage Section*/
-/* Aspirants Page Section */
+/* HOMEPAGE SECTION */
+
+/* ASPIRANTS PAGE SECTION */
+/* Aspirants Intro Section */
+.theashub-aspirants {width: 100%;margin:0px;padding: 0 5px;box-sizing: border-box;}
+.theashub-aspirants__inner {width: 100%;max-width: 1200px;margin: auto;display: grid;grid-template-columns: 1fr 1fr;gap: 100px;align-items: center;}
+.theashub-aspirants__content {max-width: 660px;}
+.theashub-aspirants__text {margin: 0;font-size: 17px;line-height: 1.7;}
+.theashub-aspirants__media {padding: 10px;width: 95%;aspect-ratio: 1 / 1;overflow: hidden;border-radius: 8px;background: transparent;display: flex;align-items: center;justify-content: center;}
+.theashub-aspirants__media img {display: block;width: 100%;height: 100%;object-fit: cover;margin: auto;}
+@media (max-width: 800px) {
+  .theashub-aspirants {padding: 0 16px;}
+  .theashub-aspirants__inner {grid-template-columns: 1fr; gap: 28px;}
+  .theashub-aspirants__content {max-width: none;}
+  .theashub-aspirants__media {order: 2;}
+}
+@media (max-width: 480px) {
+  .theashub-aspirants {margin: 5px auto;padding: 0 5px;}
+  .theashub-aspirants__inner {gap: 5px;}
+}
+
 
 .ashub-search-area{width:100%;max-width:1200px;margin:20px auto;}
 .ashub-open-search-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:min(100%,420px);min-height:50px;margin:20px auto;padding:0 20px;border:1px solid #fac926;border-radius:10px;background:transparent;color:#212428;font-size:17px;font-weight:600;cursor:pointer;transition:transform .1s ease,box-shadow .1s ease;}
