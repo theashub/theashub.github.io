@@ -1,6 +1,6 @@
 /* Welcome to theAShub | The Complete Place for Learners and Aspirants */
 /* Homepage Section*/
-
+/* Aspirants Page Section */
 
 .ashub-search-area{width:100%;max-width:1200px;margin:20px auto;}
 .ashub-open-search-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:min(100%,420px);min-height:50px;margin:20px auto;padding:0 20px;border:1px solid #fac926;border-radius:10px;background:transparent;color:#212428;font-size:17px;font-weight:600;cursor:pointer;transition:transform .1s ease,box-shadow .1s ease;}
