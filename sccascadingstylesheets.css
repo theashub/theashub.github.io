@@ -214,6 +214,72 @@ min-width: 230px;min-height: 16px;}
   }
 }  
 
+/* Important Links Section */
+#theashub-important-list,#theashub-important-list *{box-sizing:border-box;}
+#theashub-important-list{max-width:1200px;margin:20px auto;padding:0 20px;}
+.important-links-box{padding:28px;border:2px solid #edf0f3;border-radius:24px;background:#fff;}
+.important-links-list{position:relative;}
+.important-links-list::before{content:"";position:absolute;top:12px;bottom:12px;left:12px;border-left:2px dashed #fac926;}
+.important-link{position:relative;display:block;padding:16px 10px 16px 40px;border-bottom:1px solid rgba(80,70,130,.08);
+  color:#212428!important;text-decoration:none!important;transition:transform .25s ease;}
+.important-link:last-child{border-bottom:0;}
+.important-link:hover{transform:translateX(4px);}
+.important-link-dot{position:absolute;left:0;top:50%;transform:translateY(-50%);z-index:2;width:25px;height:25px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#fac926;border:3px solid #fff;box-shadow:0 3px 10px rgba(90,45,190,.16);}
+.important-link-dot::after{content:"";width:7px;height:7px;border-radius:50%;background:#fff;}
+.important-link-title{display:block;color:#212428;font-size:17px !important;line-height:1.45;font-weight:800;}
+.important-link-skeleton{position:relative;display:block;width:100%;min-width:0;padding:16px 10px 16px 40px;border-bottom:1px solid rgba(80,70,130,.08);}
+.important-link-skeleton:last-child{border-bottom:0;}
+.important-skeleton{min-width:0;}
+.important-skeleton i{display:block;background:#edf0f3;animation:importantSkeletonPulse 1.2s ease-in-out infinite;}
+@keyframes importantSkeletonPulse{
+  0%,100%{
+    opacity:1;
+  }
+  50%{
+    opacity:.55;
+  }
+}
+.important-link-dot-skeleton{position:absolute;left:0;top:50%;transform:translateY(-50%);
+  width:25px;height:25px;border-radius:50%;background:#edf0f3;animation:importantSkeletonPulse 1.2s ease-in-out infinite;}
+.important-title-skeleton{width:100%;}
+.important-title-skeleton i{height:11px;border-radius:4px;margin-bottom:7px;}
+.important-title-skeleton i:nth-child(1){
+  width:94%;}
+.important-title-skeleton i:nth-child(2){
+  width:68%;}
+.important-title-skeleton i:last-child{
+  margin-bottom:0;}
+@media(max-width:768px){
+  #theashub-important-list{
+    padding:0 10px;}
+  .important-links-box{
+    padding:18px 14px;
+    border-radius:19px;}
+  .important-link,
+  .important-link-skeleton{
+    padding:14px 8px 14px 31px;}
+  .important-links-list::before{
+    left:9px;}
+  .important-link-dot,
+  .important-link-dot-skeleton{
+    width:23px;height:23px;}
+  .important-link-dot::after{
+    width:6px;height:6px;}
+  .important-link-title{
+    font-size:16px !important;}
+  .important-title-skeleton i{height:10px;}
+}
+@media(max-width:480px){
+  #theashub-important-list{
+    padding:0 10px;}
+  .important-links-box{
+    padding:0 10px;}
+  .important-link,
+  .important-link-skeleton{
+    padding-left:31px;}
+  .important-link-title{
+    font-size:15px;}
+}
 
 
 
