@@ -95,7 +95,7 @@ min-width: 230px;min-height: 16px;}
 @media(max-width:768px){
   .tas-posts{
     margin:20px auto;
-    padding:0 10px;
+    padding:0 10px;}
   .updatepsts-more-posts{
     gap:12px;}
   .updatepsts-small-content{
