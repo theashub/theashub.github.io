@@ -1,5 +1,69 @@
 /* Welcome to theAShub | The Complete Place for Learners and Aspirants */
 /* HOMEPAGE SECTION */
+/* theAShub Intro Section */
+.career-intro {width: 100%;margin: 35px auto 30px;padding: 0 20px;box-sizing: border-box;}
+.career-intro__inner {width: 100%;max-width: 1200px;margin: 0 auto;}
+.career-intro__content {width: 100%;max-width: 1200px;}
+.career-welcome {display: inline-flex;align-items: center;justify-content: center;gap: 8px;min-height: 36px;padding: 6px 14px;margin-bottom: 20px;box-sizing: border-box;border: 2px solid #edf0f3;border-radius: 40px;background: transparent;color: #212428;font-size: 17px;  line-height: 1;  font-weight: 700;letter-spacing: 0.2px;white-space: nowrap;}
+.career-welcome__dot {width: 7px;height: 7px;min-width: 7px;display: inline-block;background: #fac926;border-radius: 50%;animation: welcomeDotPulse 2s ease-in-out infinite;}
+@keyframes welcomeDotPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 3px rgba(250, 201, 38, 0.15);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.75);
+    box-shadow: 0 0 0 6px rgba(250, 201, 38, 0.03);
+  }
+}
+#welcomeText {display: inline-flex;align-items: center;gap: 4px;
+min-width: 230px;min-height: 16px;}
+.welcome-word {display: inline-block;opacity: 0;transform: translateY(5px);animation: welcomeWordLoad 0.35s ease forwards;}
+@keyframes welcomeWordLoad {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.career-intro__title {margin: 0 0 12px;font-size: clamp(26px, 4vw, 36px);line-height: 1.18;font-weight: 700;}
+.career-intro__text {max-width: 1150px;margin: 0 5px;font-size: 17px;line-height: 1.6;}
+.hicurved-underline {position: relative;display: inline-block;z-index: 1;}
+.hicurved-underline::after {content: "";position: absolute;left: 0;bottom: -5px;width: 100%;height: 8px;border-bottom: 3px solid #fac926;border-radius: 50%;transform: rotate(-1deg);z-index: -1;}
+.label-cloud {width: 100%;max-width: 1200px;margin: 35px auto 30px;padding: 0 20px;box-sizing: border-box;display: flex;flex-wrap: wrap;justify-content: flex-start;align-items: center;gap: 10px;}
+.label-cloud a {display: inline-flex;
+  align-items: center;justify-content: center;min-width: 76px;height: 34px;padding: 0 12px;box-sizing: border-box;border: 2px solid #edf0f3;border-radius: 8px;background: transparent;color: #212428;font-size: 16px;font-weight: 700;line-height: 1.5;text-decoration: none;white-space: nowrap;transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+.label-cloud a:hover {transform: translateY(-1px);box-shadow:0 1px 5px rgba(0, 0, 0, 0.10);}
+@media (max-width: 768px) {
+  .career-intro {margin: 30px auto 25px;padding: 0 18px;}
+  .career-welcome {min-height: 34px;padding: 6px 12px;margin-bottom: 17px;font-size: 16.5px;}
+  .career-intro__title {font-size: 27px;line-height: 1.2;}
+  .career-intro__text {font-size: 16.5px;line-height: 1.6;}
+  .label-cloud {padding: 0 18px;gap: 8px;margin-top: 18px;}
+  .label-cloud a {min-width: 72px;height: 33px;padding: 0 10px;font-size: 15.5px;}
+}
+@media (max-width: 480px) {
+  .career-intro {margin: 20px auto 20px;padding: 0 10px;}
+  .career-welcome {min-height: 32px;padding: 5px 11px;margin-bottom: 25px;font-size: 16px;}
+  .career-welcome__dot {width: 6px;height: 6px;min-width: 6px;}
+  #welcomeText {min-width: 205px;}
+  .career-intro__title {font-size: 25px;line-height: 1.22;}
+  .career-intro__text {font-size: 17px;line-height: 1.6;}
+  .hicurved-underline::after {bottom: -4px;height: 7px;border-bottom-width: 2.5px;}
+  .label-cloud {margin: 18px auto 28px;padding: 0 15px;gap: 7px;}
+  .label-cloud a {min-width: 70px;height: 32px;padding: 0 9px;border-radius: 7px;font-size: 15px;}
+}
+
 
 /* ASPIRANTS PAGE SECTION */
 /* Aspirants Intro Section */
