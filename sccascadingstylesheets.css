@@ -281,6 +281,49 @@ min-width: 230px;min-height: 16px;}
     font-size:15px;}
 }
 
+/* Latest Blog Posts Section */
+.ftrblgpst-posts{width:100%;max-width:1200px;margin:20px auto;padding:0 20px;box-sizing:border-box;}
+.ftrblgpst-more-posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px;}
+.ftrblgpst-small-card{display:block;min-width:0;overflow:hidden;background:transparent;border:2px solid #edf0f3;border-radius:12px;transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+.ftrblgpst-small-card:hover{transform:translateY(-2px);box-shadow:0 1px 5px rgba(0,0,0,.1);}
+.ftrblgpst-small-content{padding:13px;}
+.ftrblgpst-small-title{margin:0;color:#212428;font-size:17px;line-height:1.4;font-weight:700;}
+.ftrblgpst-title-skeleton{height:14px;width:100%;border-radius:4px;background:#edf0f3;animation:ftrblgpstPulse 1.2s ease-in-out infinite;}
+.ftrblgpst-title-skeleton::after{content:"";display:block;width:70%;height:14px;margin-top:8px;border-radius:4px;
+  background:#edf0f3;}
+@keyframes ftrblgpstPulse{
+  0%,100%{opacity:1}
+  50%{opacity:.55}
+}
+@media(max-width:900px){
+  .ftrblgpst-more-posts{
+    grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:768px){
+  .ftrblgpst-more-posts{
+    gap:12px;}
+  .ftrblgpst-small-content{
+    padding:10px;}
+  .ftrblgpst-small-title{
+    font-size:16px;}
+}
+@media(max-width:420px){
+  .ftrblgpst-more-posts{
+    grid-template-columns:1fr;}
+  .ftrblgpst-posts{
+    margin:20px auto;
+    padding:0 10px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .ftrblgpst-small-card{
+    transition:none!important;}
+  .ftrblgpst-title-skeleton{
+    animation:none!important;}
+}
+
 
 
 /* ASPIRANTS PAGE SECTION */
