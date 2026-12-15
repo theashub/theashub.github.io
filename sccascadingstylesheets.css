@@ -64,6 +64,56 @@ min-width: 230px;min-height: 16px;}
   .label-cloud a {min-width: 70px;height: 32px;padding: 0 9px;border-radius: 7px;font-size: 15px;}
 }
 
+/* Latest Updates Blog Section */
+.tas-posts{width:100%;max-width:1200px;margin:20px auto;padding:0 19px;box-sizing:border-box;}
+.updatepsts-more-posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px;}
+.updatepsts-small-card{display:block;min-width:0;overflow:hidden;background:transparent;border:2px solid #edf0f3;border-radius:12px;transition:transform .25s ease,box-shadow .25s ease;}
+.updatepsts-small-card:hover{transform:translateY(-2px);
+  box-shadow:0 1px 5px rgba(0,0,0,.1);}
+.updatepsts-small-image-wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#edf0f3;}
+.updatepsts-small-image{width:100%;height:100%;display:block;object-fit:cover;object-position:center;transition:transform .35s ease;}
+.updatepsts-small-card:hover .updatepsts-small-image{
+  transform:scale(1.03);}
+.updatepsts-small-content{padding:13px;}
+.updatepsts-small-title{margin:0;color:#212428;font-size:17px;line-height:1.4;font-weight:700;}
+.tas-blog-title-skeleton{height:14px;width:100%;border-radius:4px;background:#edf0f3;animation:tasBlogPulse 1.2s ease-in-out infinite;}
+.tas-blog-title-skeleton::after{content:"";display:block;width:70%;height:14px;margin-top:8px;border-radius:4px;background:#edf0f3;}
+.tas-blog-image-skeleton{position:absolute;inset:0;z-index:3;background:#edf0f3;animation:tasBlogPulse 1.2s ease-in-out infinite;}
+@keyframes tasBlogPulse{
+  0%,100%{
+    opacity:1;
+  }
+  50%{
+    opacity:.55;
+  }
+}
+@media(max-width:900px){
+  .updatepsts-more-posts{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media(max-width:768px){
+  .tas-posts{
+    margin:20px auto;
+    padding:0 10px;
+  .updatepsts-more-posts{
+    gap:12px;}
+  .updatepsts-small-content{
+    padding:10px;}
+  .updatepsts-small-title{
+    font-size:16px;}
+}
+@media(max-width:420px){
+  .updatepsts-small-image-wrap{
+    display:none;}
+  .updatepsts-more-posts{
+    grid-template-columns:1fr;}
+  .tas-posts{
+    margin:20px auto;
+    padding:0 10px;}
+}
+
+
 
 /* ASPIRANTS PAGE SECTION */
 /* Aspirants Intro Section */
