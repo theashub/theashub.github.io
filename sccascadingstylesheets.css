@@ -309,6 +309,7 @@ min-width: 230px;min-height: 16px;}
     padding:10px;}
   .ftrblgpst-small-title{
     font-size:16px;}
+    .ftrblgpst-posts{margin:20px auto;padding:0 10px;}
 }
 @media(max-width:420px){
   .ftrblgpst-more-posts{
