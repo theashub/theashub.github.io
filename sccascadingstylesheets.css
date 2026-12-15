@@ -325,6 +325,43 @@ min-width: 230px;min-height: 16px;}
     animation:none!important;}
 }
 
+/* Footer & Disclaimer & Social Section */
+.feedback-box{width:100%;max-width:1200px;margin:20px auto;padding:0 10px;box-sizing:border-box;}
+.feedback-box p{margin:0;font-size:17px;line-height:1.7;}
+.ftrhicurved-underline{position:relative;display:inline-block;}
+.ftrhicurved-underline::after{content:"";position:absolute;left:0;bottom:-2px;width:100%;height:8px;border-bottom:3px solid #fac926;border-radius:50%;transform:rotate(-1deg);}
+@media(max-width:480px){
+  .feedback-box{padding:0 14px;}
+  .feedback-box p{font-size:16px;}
+}
+.dsc-social-wrap{width:100%;max-width:1200px;margin:20px auto;padding:0 10px;box-sizing:border-box;display:grid;grid-template-columns:minmax(0, 7fr) minmax(240px, 3fr);gap:30px;align-items:center;}
+.dsc-box{width:100%;box-sizing:border-box;}
+.dsc-box p{margin:0;font-size:15px;line-height:1.5;}
+.career-social{display:flex;align-items:center;justify-content:flex-end;gap:8px;}
+.career-social a{width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:2px solid #edf0f3;border-radius:6px;color:#212428;background:transparent;
+  text-decoration:none;  transition:
+    background .2s ease,
+    border-color .2s ease,
+    color .2s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+.career-social a:hover{transform:translateY(-2px);box-shadow:0 4px 5px rgba(0,0,0,.10);}
+.career-social svg{width:18px;height:18px;fill:currentColor;
+  transition:transform .2s ease;}
+.career-social a:hover svg{transform:scale(1.08);}
+@media(max-width:768px){  .dsc-social-wrap{
+    grid-template-columns:1fr;
+    gap:16px;}
+  .career-social{
+    justify-content:flex-start;}
+}
+@media(max-width:480px){
+  .dsc-social-wrap{padding:0 14px;gap:14px;}
+  .dsc-box p{font-size:15px;}
+  .career-social{gap:6px;}
+  .career-social a{width:36px;height:36px;}
+}
 
 
 /* ASPIRANTS PAGE SECTION */
